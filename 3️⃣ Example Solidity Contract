@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+contract MyChainTest {
+    string public message = "Hello from my EVM chain";
+
+    function setMessage(string memory _msg) public {
+        message = _msg;
+    }
+}
